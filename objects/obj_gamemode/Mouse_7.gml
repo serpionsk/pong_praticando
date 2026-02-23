@@ -1,0 +1,1 @@
+global.gamemode2p = !global.gamemode2p;
